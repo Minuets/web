@@ -549,38 +549,49 @@ nav {
   background: var(--color-white-12, rgba(255, 255, 255, 0.12));
   border-radius: 50px;
 }
+
 /* info_section */
-.info_section{
+.info_section {
   padding: 0 5vw;
   height: auto;
   z-index: 1;
-  background: linear-gradient(0deg, rgba(255, 255, 255, 0.20) 0%, rgba(255, 255, 255, 0.20) 100%), radial-gradient(65.42% 69.28% at 25.29% 35.27%, rgba(255, 226, 166, 0.30) 0%, rgba(139, 122, 88, 0.30) 62.42%, rgba(102, 102, 102, 0.30) 100%), radial-gradient(109.11% 76.01% at 92.76% 3.76%, #FFE2A6 0%, #A6936A 30%, #FFE2A6 60%, #FFC9A2 100%);
+  background: linear-gradient(124deg,
+      color-mix(in oklch, #f97316 86%, white) 0%,
+      #f97316 24%,
+      color-mix(in oklch, #f97316 48%, #0f172a) 48%,
+      #0f172a 72%,
+      color-mix(in oklch, #0f172a 70%, black) 100%);
 }
-.info_section .wrapper{
+
+.info_section .wrapper {
   display: flex;
   gap: 30px;
   justify-content: center;
   align-items: flex-start;
   padding: 50vh 0;
 }
-.info_section .info_tit{
-  width: clamp(300px,40vw,500px);
+
+.info_section .info_tit {
+  width: clamp(300px, 40vw, 500px);
   min-height: calc(100vh - 120px);
   position: sticky;
   top: 96px;
   align-self: flex-start;
 }
-.info_section .info_tit h2{
+
+.info_section .info_tit h2 {
   line-height: 1.1;
 }
-.section_lead{
+
+.section_lead {
   min-width: 440px;
   margin: 20px 0 24px;
   color: var(--ink);
   font-size: 0.8rem;
   font-weight: 100;
 }
-.sticky_box{
+
+.sticky_box {
   width: 100%;
   height: 42vh;
   background-size: cover;
@@ -588,31 +599,77 @@ nav {
   border-radius: 24px;
   box-shadow: 0 24px 70px rgba(108, 80, 27, .08);
 }
-.info_section .projects_all{
+
+.info_section .projects_all {
   flex: 1;
   display: flex;
   flex-direction: column;
   gap: 20vh;
 }
-.info_section .projects_all .card{
+
+.info_section .projects_all .card {
   position: relative;
   overflow: hidden;
   min-height: 52vh;
   border-radius: 22px;
-  padding: clamp(28px,4vw,54px);
-  background: #ccc;
+  padding: clamp(28px, 4vw, 54px);
+  background:
+    linear-gradient(124deg, color-mix(in oklch, #f97316 18%, white), transparent 62%),
+    radial-gradient(ellipse at 20% 30%, #f97316 0 18%, transparent 52%),
+    radial-gradient(ellipse at 78% 42%, #0f172a 0 20%, transparent 56%),
+    linear-gradient(180deg, color-mix(in oklch, #0f172a 38%, white), color-mix(in oklch, #f97316 24%, black));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
 }
-.info_section .projects_all .card::before{
+
+.info_section .projects_all .card::before {
   content: '';
   position: absolute;
   inset: 18px;
-  border: 1px solid rgba(255,255,255,0.08);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 16px;
   pointer-events: none;
 }
 
+.process_number {
+  position: absolute;
+  top: 30px;
+  right: 34px;
+  color: rgba(242, 208, 70, 0.58);
+  font-family: var(--en-lang2);
+  font-size: clamp(4rem, 9vw, 8rem);
+  line-height: 1;
+}
+
+.info_section .projects_all h4 {
+  position: relative;
+  max-width: 11ch;
+  margin-bottom: 18px;
+  font-size: clamp(2rem, 4vw, 4rem);
+  line-height: 1;
+}
+
+.info_section .projects_all p {
+  position: relative;
+  max-width: 560px;
+  color: rgba(233, 238, 245, 0.76);
+  font-size: 1.04rem;
+}
+
 /* pin_scene */
-.pin_scene{
+.pin_scene {
   height: 100vh;
-  background: #ddd;
+  background-color: #101827;
+  background-image:
+    repeating-radial-gradient(ellipse at 18% 26%, transparent 0 18px, color-mix(in oklch, #be6819 28%, transparent) 19px 20px, transparent 21px 36px),
+    repeating-radial-gradient(ellipse at 82% 72%, transparent 0 22px, color-mix(in oklch, #161e92 24%, transparent) 23px 24px, transparent 25px 42px),
+    radial-gradient(circle at 18% 24%, #be6819 0 16%, transparent 46%),
+    radial-gradient(circle at 82% 18%, #161e92 0 18%, transparent 48%),
+    radial-gradient(circle, rgba(255, 255, 255, .16) 0 1px, transparent 1px),
+    linear-gradient(118deg, color-mix(in oklch, #101827 84%, black), color-mix(in oklch, #be6819 20%, #101827));
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 9px 9px, 100% 100%;
+  background-blend-mode: multiply, overlay, screen, lighten, soft-light, normal;
+  z-index: 2;
+  overflow: hidden;
 }
