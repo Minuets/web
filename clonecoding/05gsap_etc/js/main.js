@@ -737,7 +737,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
   gsap.to('.cta_section .cta_btn', {
     x: 0,
     y: 0,
-    opacity:1,
+    opacity: 1,
     duration: 0.6,
     ease: 'power2.out',
     scrollTrigger: {
