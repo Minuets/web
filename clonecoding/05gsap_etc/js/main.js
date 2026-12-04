@@ -458,7 +458,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
   const horizontalTween = gsap.to('.track', {
     //트랙을 왼쪽으로 이동시켜 오른쪽 카드들이 보이게 함
     x: () => -totalWidth(),
-    ease: '',
+    ease: 'none',
     scrollTrigger: {
       trigger: '.horizontal_section',
       start: 'top top',
