@@ -1074,3 +1074,266 @@ nav {
   display: inline-block;
   position: relative;
 }
+
+@media (max-width:1180px) {
+  .feature_card {
+    flex-basis: calc((100% - 16px)/2);
+    padding: clamp(44px, 5.4vw, 64px) clamp(36px, 5vw, 52px);
+  }
+
+  .section_lead {
+    min-width: 100%;
+  }
+}
+
+@media (max-width:900px) {
+  .feature_card {
+    flex-basis: 100%;
+    min-height: clamp(440px, 56vw, 520px);
+  }
+
+  .project_body {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    column-gap: clamp(42px, 8vw, 96px);
+    margin-top: clamp(92px, 13vw, 128px);
+  }
+
+  .feature_card h3 {
+    flex: 0 1 clamp(250px, 34vw, 330px);
+    margin: 0;
+  }
+
+  .mtauto {
+    margin: 0;
+    flex: 1 1 360px;
+    max-width: 430px;
+    padding-top: 0;
+  }
+
+  .info_section .wrapper {
+    flex-direction: column;
+    padding: 24vh 0;
+  }
+
+  .info_section .info_tit {
+    width: 100%;
+    min-height: auto;
+    position: static;
+    top: auto;
+  }
+
+  .info_section .projects_all {
+    gap: 32px;
+    width: 100%;
+  }
+
+  .info_section .projects_all .card {
+    min-height: 380px;
+  }
+
+  .track {
+    gap: 12vw;
+    padding: 0 34vw 0 6vw;
+  }
+
+  .track::before {
+    flex-basis: 24vw;
+  }
+
+  .track::after {
+    flex-basis: 68vw;
+  }
+
+  .case_panel {
+    flex-direction: column;
+    flex-basis: 88vw;
+    height: 76vh;
+    justify-content: flex-start;
+    gap: 20px;
+  }
+
+  .case_copy {
+    flex: 0 0 auto;
+    min-width: 0;
+    width: 100%;
+  }
+
+  .case_copy h2 {
+    max-width: 12ch;
+    font-size: clamp(2.4rem, 9vw, 4.2rem);
+  }
+
+  .case_media {
+    min-width: 0;
+    width: 100%;
+    height: 48%;
+  }
+}
+
+@media(max-width:640px) {
+  .container {
+    padding-inline: 16px;
+  }
+
+  section {
+    padding: 72px 0;
+  }
+
+  .header_row {
+    height: 60px;
+  }
+
+  h1.brand_logo img {
+    height: 44px;
+  }
+
+  .mobile_panel {
+    top: 60px;
+  }
+
+  /* 모바일에서는 글자와 가로스크롤 여백을 줄여서 한 화면에 읽히게 맞춘다. */
+  .hero_title {
+    max-width: 340px;
+    font-size: clamp(30px, 8.5vw, 34px);
+    line-height: 1.18;
+  }
+
+  .hero_sub {
+    max-width: 320px;
+    line-height: 1.55;
+  }
+
+  h2 {
+    font-size: clamp(2.1rem, 10vw, 3rem);
+    line-height: 1.14;
+  }
+
+  .marquee_section {
+    min-height: 150vh;
+    height: auto;
+  }
+
+  .marquee_wrap {
+    height: 3.4rem;
+    font-size: 3.4rem;
+  }
+
+  .photo {
+    width: min(62vw, 300px)
+  }
+
+  .feature_card {
+    min-height: 560px;
+    padding: 34px 24px;
+  }
+
+  .project_body {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    column-gap: 0;
+    margin-top: 0;
+  }
+
+  .feature_card h3,
+  .mtauto {
+    flex: 0 1 auto;
+    max-width: none;
+  }
+
+  .feature_card h3 {
+    margin: clamp(42px, 5vw, 56px) 0 0;
+    min-height: auto;
+  }
+
+  .mtauto {
+    margin-top: auto;
+    padding-top: clamp(32px, 4vw, 48px);
+  }
+
+  .feature_card h3>strong {
+    max-width: 10ch;
+  }
+
+  .pin_copy {
+    top: 12%
+  }
+
+  .track {
+    gap: 16vw;
+    padding: 0 42vw 0 4vw;
+  }
+
+  .track::before {
+    flex-basis: 34vw;
+  }
+
+  .track::after {
+    flex-basis: 82vw;
+  }
+
+  .case_panel {
+    flex-basis: 92vw;
+    height: 78dvh;
+    margin: 0;
+    padding: 28px;
+  }
+
+  .case_panel::before {
+    inset: 14px;
+  }
+
+  .case_meta {
+    gap: 8px;
+  }
+
+  .case_meta li {
+    font-size: .76rem;
+  }
+
+  .case_image:nth-child(1) {
+    width: 52%;
+    height: 48%;
+    right: 26%;
+  }
+
+  .case_image:nth-child(2) {
+    width: 56%;
+    height: 58%;
+    right: 0;
+  }
+
+  .case_image:nth-child(3) {
+    width: 46%;
+    height: 44%;
+  }
+
+  .stat_list {
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 16px;
+  }
+
+  .stat_box {
+    display: flex;
+    flex: 0 0 auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: clamp(148px, 38vw, 190px);
+    padding: 28px 18px;
+  }
+
+  .stat_value {
+    font-size: clamp(54px, 16vw, 72px);
+    line-height: .95;
+  }
+
+  .stat_label {
+    margin-top: 10px;
+    font-size: clamp(18px, 4.8vw, 22px);
+    line-height: 1.25;
+  }
+}
